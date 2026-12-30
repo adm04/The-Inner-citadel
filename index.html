@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en" class="intro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Inner Citadel</title>
+<meta name="description" content="A short Stoic quote or story for every day of the year, with a note on what it means.">
+<meta name="theme-color" content="#8b1a15">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath fill='%238b1a15' d='M0 0h8v8H0z'/%3E%3Cpath fill='%23f7b03f' d='M2 2h4v4H2z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<div id="loader" role="status" aria-label="Loading"><p>The Inner Citadel</p><p class="n"><i></i><span><b>0</b>%</span></p></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<a class="logo" href="#top">The Inner Citadel</a>
+
+<main id="top">
+  <section class="hero" id="hero">
+    <header class="bar">
+      <nav aria-label="Days"><button data-go="today">Today</button><button data-go="yesterday">Yesterday</button><button data-go="random">Random</button><button data-go="timeline">Timeline</button><button data-go="stoicism">Stoicism</button><button data-go="marcus">Marcus</button></nav>
+      <button class="signin" data-go="share">Share</button>
+    </header>
+    <h1 class="display tl"><span data-day></span><br><span data-month></span></h1>
+    <p class="display br">Stoicism,<br>daily</p>
+    <a class="lede" href="#quote">A few lines a day from Marcus<br>Aurelius, Seneca and Epictetus.<br><u>Read today’s</u></a>
+    <dl class="stat s1"><dt data-n></dt><dd>Day of the year</dd></dl>
+    <dl class="stat s2"><dt data-voice></dt><dd data-kind></dd></dl>
+    <dl class="stat s3"><dt data-theme></dt><dd>This month’s<br>theme</dd></dl>
+  </section>
+  <div class="track"></div>
+</main>
+
+<section id="learn" aria-label="What Stoicism is">
+  <div class="panels">
+    <article class="pn"><h2>What is Stoicism?</h2><p>It’s a way of living that people started teaching in Athens around 300 BC. It’s easier to follow if you picture a tree.</p><p class="sm">The Stoics did something similar. They compared philosophy to a piece of land, with nature as the soil and good character as the crop.</p></article>
+    <article class="pn"><p class="k">The roots</p><h2>Nature</h2><p>The Stoics said to live in agreement with nature. You’re a small part of a very large world, and you were given a mind that can think things through. A good life takes both into account.</p></article>
+    <article class="pn"><p class="k">The trunk</p><h2>What you control</h2><p>Your opinions, your choices and what you do next are up to you. It’s a short list, and everything else in Stoicism grows out of it.</p></article>
+    <article class="pn"><p class="k">The weather</p><h2>What you don’t</h2><p>Money, illness, luck and what other people think of you. You can prepare for them, the way a tree puts down roots, but you can’t give them orders. So the Stoics tried not to stake their happiness on them.</p></article>
+    <article class="pn"><p class="k">The branches</p><h2>Four virtues</h2><dl><dt>Wisdom</dt><dd>telling what matters from what doesn’t</dd><dt>Courage</dt><dd>doing the right thing when you’re afraid</dd><dt>Justice</dt><dd>treating other people fairly</dd><dt>Self-control</dt><dd>knowing when you’ve had enough</dd></dl></article>
+    <article class="pn"><p class="k">The leaves</p><h2>Letting go</h2><p>Everything has its season, and people do too. Marcus told himself to end his journey content, “as an olive falls off when it is ripe, blessing nature who produced it, and thanking the tree on which it grew.”</p><p class="sm">Meditations 4.48</p></article>
+  </div>
+  <ul class="names" aria-hidden="true"><li><b>Wisdom</b></li><li><b>Courage</b></li><li><b>Justice</b></li><li><b>Self-control</b></li></ul>
+</section>
+
+<section id="life" aria-label="The life of Marcus Aurelius">
+  <header><h2>Marcus Aurelius</h2><p>He ruled Rome for nineteen years, through a plague and a long war, and kept a private notebook about how to be a better man. This is his life from start to finish.</p></header>
+  <div class="cols"><figure><div class="pics"><img data-pic="rider" class="on" src="/src/assets/rider.png" alt="Bronze statue of Marcus Aurelius on horseback, right arm raised"><img data-pic="bread" src="/src/assets/bread.png" alt="Painting of Marcus Aurelius on a flight of steps while soldiers give out bread"></div><div class="rule" aria-hidden="true"></div>
+    <figcaption><b class="now">121 AD</b><span class="cap" data-pic="rider">The bronze statue from the Capitoline Hill, Rome</span><span class="cap" data-pic="bread" hidden>Joseph-Marie Vien, Marcus Aurelius giving out bread, 1765</span></figcaption></figure>
+  <div class="chs">
+    <article class="ch" data-y="121" data-pic="rider"><p class="y">121 AD</p><h3>A boy in Rome</h3><p>He was born in Rome in April 121, into a rich family with roots in Spain. His father died when he was small, and his grandfather brought him up. The emperor Hadrian noticed the boy and gave him a nickname, Verissimus, which means “most truthful”.</p></article>
+    <article class="ch" data-y="133" data-pic="rider"><p class="y">133 AD</p><h3>A bed on the floor</h3><p>At about twelve he took up philosophy. He put on the rough cloak that Greek philosophers wore and began sleeping on the ground. His mother talked him into a bed, with a few animal skins on it.</p></article>
+    <article class="ch" data-y="138" data-pic="rider"><p class="y">138 AD</p><h3>Chosen</h3><p>Hadrian was dying and needed an heir. He picked Antoninus Pius, on condition that Antoninus adopted Marcus. At sixteen Marcus was in line to rule the empire. An ancient biography says that he was more alarmed than pleased about it.</p></article>
+    <article class="ch" data-y="145" data-pic="rider"><p class="y">145 AD</p><h3>A family, and a book</h3><p>He married Faustina, the daughter of Antoninus. They had at least fourteen children over the years, and most of them died before he did. In this period a teacher named Rusticus lent him a copy of Epictetus, who had once been a slave. Marcus was still quoting him decades later.</p></article>
+    <article class="ch" data-y="161" data-pic="rider"><p class="y">161 AD</p><h3>Emperor</h3><p>Antoninus died and left him the empire. Marcus could have ruled alone. He insisted on sharing the title with his adoptive brother, Lucius Verus, and Rome had two emperors for the first time.</p></article>
+    <article class="ch" data-y="166" data-pic="bread"><p class="y">166 AD</p><h3>Plague</h3><p>Soldiers coming home from a war in the east brought a disease with them. It came back again and again for years and may have killed millions. There was famine too. Eighteenth-century painters liked to show Marcus in these years, giving out bread.</p></article>
+    <article class="ch" data-y="170" data-pic="bread"><p class="y">170 AD</p><h3>Notes to himself</h3><p>Lucius had died, and tribes were crossing the Danube. Marcus sold treasures from the palace to help pay for the war and spent most of his last ten years at the frontier. There he wrote short notes in Greek, reminding himself how to behave. One part is marked “among the Quadi”, the people he was fighting. We call the notes the Meditations.</p></article>
+    <article class="ch" data-y="175" data-pic="bread"><p class="y">175 AD</p><h3>Betrayed</h3><p>A general he trusted, Avidius Cassius, heard that Marcus was dead and declared himself emperor. Marcus hoped to pardon him, but Cassius’ own men killed him first. Faustina died the same year.</p></article>
+    <article class="ch" data-y="177" data-pic="rider"><p class="y">177 AD</p><h3>His son</h3><p>Marcus made his son Commodus co-emperor. Commodus turned out to be a cruel ruler, and people have argued ever since about why Marcus, of all people, chose him.</p></article>
+    <article class="ch" data-y="180" data-pic="rider"><p class="y">180 AD</p><h3>The last watch</h3><p>He fell ill on campaign and died on 17 March 180, aged 58. The historian Cassius Dio says that an officer came to ask him for the night’s password. “Go to the rising sun,” he said. “I am already setting.”</p></article>
+    <article class="ch" data-y="181" data-pic="rider"><p class="y">After</p><h3>What was left</h3><p>Nobody knows who saved the notes, but somebody did, and they were first printed in 1559. The bronze statue of him on horseback survived as well. For centuries people thought it was Constantine, the first Christian emperor, so they didn’t melt it down.</p></article>
+  </div></div>
+</section>
+
+<section id="timeline" aria-label="Timeline of the year">
+  <div class="tlTop"><button data-go="top">Back to top</button><button data-go="all">Calendar</button></div>
+  <div class="tlBody"><p class="tlKick"><span id="tlDate"></span><span id="tlTitle"></span></p>
+    <div id="tlFace"><p id="tlQuote"></p><p id="tlSrc"></p></div>
+    <button id="tlRead" data-key="01-01">Open this day</button></div>
+  <div id="dial" role="slider" tabindex="0" aria-label="Day of the year" aria-valuemin="1" aria-valuemax="366"><canvas></canvas></div>
+  <div id="tlMonths"></div>
+  <p class="tlHelp"><span>Drag the lines, or use the arrow keys.</span><span><i></i>Story</span></p>
+</section>
+<div id="shutter" aria-hidden="true"></div>
+
+<div class="fixed" id="stage">
+  <article class="lines" id="t1" aria-live="polite"></article>
+  <h2 class="display tl lines" id="t2"><span><i>Rome</i></span><span class="swap"><i class="rise">rises.</i><i class="fall">falls.</i></span></h2>
+  <h2 class="display tl lines" id="t3"><span><i>Some walls</i></span><span><i>still stand.</i></span></h2>
+  <div class="year" id="year"><b></b><span>2026</span></div>
+  <div class="mouse" id="mouse" aria-hidden="true"><b></b></div>
+</div>
+
+<!-- closing frame: the hero comes back once the bust has re-formed -->
+<div class="hero fixed" id="end" inert>
+  <header class="bar">
+    <nav aria-label="Days, repeated"><button data-go="today">Today</button><button data-go="yesterday">Yesterday</button><button data-go="random">Random</button><button data-go="timeline">Timeline</button><button data-go="stoicism">Stoicism</button><button data-go="marcus">Marcus</button></nav>
+    <button class="signin" data-go="share">Share</button>
+  </header>
+  <h2 class="display tl lines" id="endTitle"></h2>
+  <p class="display br lines late"><span><i>Keep</i></span><span><i>scrolling</i></span></p>
+  <p class="lede reflect" data-reflect></p>
+  <dl class="stat s1"><dt data-n></dt><dd>Day of the year</dd></dl>
+  <dl class="stat s2"><dt data-voice></dt><dd data-kind></dd></dl>
+  <dl class="stat s3"><dt data-theme></dt><dd>This month’s<br>theme</dd></dl>
+</div>
+<dialog id="days" data-lenis-prevent aria-label="All days">
+  <header><p class="display">All days</p><button data-go="close">Close</button></header>
+  <div class="months"></div>
+  <footer><p>The quotes come from public-domain translations: George Long (Meditations, Enchiridion), Hastings Crossley (Golden Sayings), Aubrey Stewart (Seneca). The stories are retold from the ancient or modern source named under each one. The daily notes were written for this site.</p><p>Bust sculpted as Marcus Aurelius over a scan by the Three D Scans project. The life of Marcus follows his own notes, the Historia Augusta and Cassius Dio. Painting by Joseph-Marie Vien, 1765.</p></footer>
+</dialog>
+<div class="toast" role="status"></div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
