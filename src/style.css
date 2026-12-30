@@ -21,7 +21,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--amber); outline
 .track { height: 1400vh; }
 .hero { position: relative; height: 100vh; z-index: 2; }
 .fixed { position: fixed; inset: 0; height: auto; pointer-events: none; z-index: 3; }
-.logo { position: fixed; z-index: 5; left: var(--m); top: calc(39 * var(--u)); font-size: calc(22 * var(--u)); line-height: 1.2; font-weight: 400; letter-spacing: -.045em; }
+.logo { position: fixed; z-index: 5; left: var(--m); top: calc(16 * var(--u)); display: flex; align-items: center; gap: calc(14 * var(--u)); font-size: calc(22 * var(--u)); line-height: 1.2; font-weight: 400; letter-spacing: -.045em; }
+.logo img { height: calc(72 * var(--u)); }
 
 .bar { position: absolute; inset: 0 0 auto; z-index: 2; font: 400 calc(18 * var(--u))/1 'Geist Mono', monospace; text-transform: uppercase; letter-spacing: -.06em; }
 .bar nav { position: absolute; left: calc(600 * var(--u)); top: calc(44 * var(--u)); display: flex; gap: calc(38 * var(--u)); }
@@ -151,7 +152,7 @@ html.intro { overflow: hidden; }  .intro #hero { pointer-events: none; }
   #loader { font-size: calc(27 * var(--u)); } #loader .n { font-size: calc(84 * var(--u)); }
   :root { --u: calc(100vw / 860); --m: calc(44 * var(--u)); }
   .bar nav { left: var(--m); top: calc(122 * var(--u)); gap: calc(30 * var(--u)); } .bar nav [data-go=yesterday] { display: none; }
-  .logo { font-size: calc(36 * var(--u)); top: calc(44 * var(--u)); }
+  .logo { font-size: calc(36 * var(--u)); top: calc(17 * var(--u)); } .logo img { height: calc(96 * var(--u)); }
   .bar { font-size: calc(27 * var(--u)); } .signin.signin { top: calc(32 * var(--u)); width: calc(160 * var(--u)); height: calc(66 * var(--u)); }
   .tl { top: calc(205 * var(--u)); } .display { font-size: calc(118 * var(--u)); line-height: calc(112 * var(--u)); }
   .br { left: auto; right: var(--m); bottom: calc(190 * var(--u)); }
