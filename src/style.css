@@ -35,12 +35,15 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--amber); outline
 .tl { left: var(--m); top: calc(169 * var(--u)); }
 .br { left: calc(1475 * var(--u)); bottom: calc(43 * var(--u)); }
 .lede { position: absolute; left: var(--m); bottom: calc(44 * var(--u)); font-size: calc(20 * var(--u)); line-height: calc(21 * var(--u)); font-weight: 500; letter-spacing: 0; }
-.hq { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 5; overflow: hidden; max-width: calc(440 * var(--u)); margin-bottom: .3em; }
+.hq { position: absolute; left: var(--m); top: calc(150 * var(--u)); width: calc(600 * var(--u)); letter-spacing: -.05em; line-height: 1.06; }
+.hq.q1 { font-size: calc(76 * var(--u)); } .hq.q2 { font-size: calc(58 * var(--u)); } .hq.q3 { font-size: calc(46 * var(--u)); } .hq.q4 { font-size: calc(36 * var(--u)); letter-spacing: -.035em; }
+.hq small { display: block; margin-top: calc(22 * var(--u)); font-size: calc(20 * var(--u)); line-height: 1.2; letter-spacing: 0; font-weight: 500; }
+.date { position: absolute; right: var(--m); top: calc(128 * var(--u)); font-size: calc(30 * var(--u)); line-height: 1; font-weight: 400; letter-spacing: -.04em; }
 .stat { position: absolute; padding-left: calc(27 * var(--u)); font-size: calc(13.5 * var(--u)); line-height: calc(15 * var(--u)); }
 .stat::before { content: ''; position: absolute; left: 0; top: calc(1 * var(--u)); width: calc(14 * var(--u)); height: calc(14 * var(--u)); background: var(--amber); }
 .stat dt { font-weight: 500; }
 .stat dd { font: 400 calc(13 * var(--u))/calc(14 * var(--u)) 'Geist Mono', monospace; text-transform: uppercase; opacity: .55; margin-top: calc(2 * var(--u)); }
-.s1 { left: 88.95%; top: 22.2%; } .s2 { left: 84.55%; top: 43.2%; } .s3 { left: 12.6%; top: 66.9%; }
+.s1 { left: 88.95%; top: 22.2%; } .s2 { left: 84.55%; top: 43.2%; } .s3 { left: 12.6%; top: 66.9%; } #hero .s3 { left: var(--m); top: auto; bottom: calc(44 * var(--u)); }
 
 .year { position: absolute; left: var(--m); bottom: calc(42 * var(--u)); display: flex; align-items: center; gap: calc(22 * var(--u)); font-size: calc(59 * var(--u)); line-height: 1.25; font-weight: 300; letter-spacing: -.065em; opacity: 0; transition: opacity .35s; }
 .year b { width: calc(26 * var(--u)); height: calc(26 * var(--u)); background: var(--amber); }
@@ -49,7 +52,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--amber); outline
 @keyframes drop { 0% { transform: translateY(-40%); opacity: 0; } 25%, 60% { opacity: 1; } 100% { transform: translateY(170%); opacity: 0; } }
 .on { opacity: 1; }
 
-.lede u { text-underline-offset: .2em; text-decoration-thickness: 1px; } a.lede:hover u { color: var(--amber); }
+.hq u { text-underline-offset: .2em; text-decoration-thickness: 1px; } .hq:hover u { color: var(--amber); }
 .reflect.reflect { width: calc(440 * var(--u)); }
 #end .br { left: auto; right: calc(40 * var(--u)); }
 .reflect { width: calc(520 * var(--u)); font-size: calc(30 * var(--u)); line-height: 1.24; font-weight: 400; letter-spacing: -.02em; }
@@ -146,7 +149,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--amber); outline
 #loader .n { top: auto; bottom: calc(42 * var(--u)); display: flex; align-items: center; gap: calc(22 * var(--u)); font: 300 calc(59 * var(--u))/1.25 'Host Grotesk', sans-serif; letter-spacing: -.065em; }
 #loader i { width: calc(26 * var(--u)); height: calc(26 * var(--u)); background: var(--amber); } #loader b { font-weight: inherit; }
 .logo, #hero > * { transition: opacity .6s .25s, transform .9s .2s var(--out); }
-.intro .logo, .intro #hero > * { opacity: 0; transition: none; } .intro #hero .tl, .intro #hero .br { transform: translateY(18%); }
+.intro .logo, .intro #hero > * { opacity: 0; transition: none; } .intro #hero .hq, .intro #hero .br { transform: translateY(18%); }
 html.intro { overflow: hidden; }  .intro #hero { pointer-events: none; }
 
 @media (max-aspect-ratio: 1/1) {
@@ -157,10 +160,12 @@ html.intro { overflow: hidden; }  .intro #hero { pointer-events: none; }
   .bar { font-size: calc(27 * var(--u)); } .signin.signin { top: calc(32 * var(--u)); width: calc(160 * var(--u)); height: calc(66 * var(--u)); }
   .tl { top: calc(205 * var(--u)); } .display { font-size: calc(118 * var(--u)); line-height: calc(112 * var(--u)); }
   .br { left: auto; right: var(--m); bottom: calc(190 * var(--u)); }
-  .lede { font-size: calc(29 * var(--u)); line-height: calc(33 * var(--u)); } .hq { -webkit-line-clamp: 3; max-width: calc(772 * var(--u)); margin: 0; }
+  .lede { font-size: calc(29 * var(--u)); line-height: calc(33 * var(--u)); }
+  .hq { top: auto; bottom: calc(44 * var(--u)); width: calc(772 * var(--u)); } .hq.q1 { font-size: calc(68 * var(--u)); } .hq.q2 { font-size: calc(54 * var(--u)); } .hq.q3 { font-size: calc(45 * var(--u)); } .hq.q4 { font-size: calc(37 * var(--u)); } .hq small { font-size: calc(28 * var(--u)); margin-top: calc(14 * var(--u)); }
+  .date { top: calc(205 * var(--u)); font-size: calc(46 * var(--u)); } #hero .br { display: none; }
   .stat { font-size: calc(25 * var(--u)); line-height: 1.1; padding-left: calc(32 * var(--u)); } .stat dd { font-size: calc(22 * var(--u)); line-height: 1.1; }
   .stat::before { width: calc(18 * var(--u)); height: calc(18 * var(--u)); top: .2em; }
-  .s1 { left: 66%; top: 25%; } .s2 { display: none; } .s3 { left: 5.2%; top: 25%; } #end .bar { height: calc(190 * var(--u)); transform: translateY(-130%); } #end.in .bar { transform: none; }
+  .s1 { left: 66%; top: calc(280 * var(--u)); } .s2 { display: none; } .s3, #hero .s3 { left: 5.2%; top: calc(210 * var(--u)); bottom: auto; } #end .bar { height: calc(190 * var(--u)); transform: translateY(-130%); } #end.in .bar { transform: none; }
   #t1 { top: calc(150 * var(--u)); width: calc(772 * var(--u)); padding: 0; } #t1 .kick, #t1 .src { font-size: calc(26 * var(--u)); }
   #t1 .q1 { font-size: calc(104 * var(--u)); } #t1 .q2 { font-size: calc(78 * var(--u)); } #t1 .q3 { font-size: calc(62 * var(--u)); } #t1 .q4 { font-size: calc(52 * var(--u)); } #t1 .story { font-size: calc(39 * var(--u)); }
   #endTitle { width: calc(700 * var(--u)); } .reflect.reflect { width: calc(772 * var(--u)); font-size: calc(35 * var(--u)); line-height: 1.22; } #end .br { display: none; } #end .stat { display: none; }

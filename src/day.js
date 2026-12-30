@@ -21,14 +21,15 @@ function lines(text, cls, host) {
   p.innerHTML = rows.map(r => `<span><i>${esc(r.join(' '))}</i></span>`).join('');
 }
 
+const size = L => L < 75 ? 'q1' : L < 135 ? 'q2' : L < 215 ? 'q3' : 'q4';
 const quoted = e => e.k === 'story' ? e.q : `“${e.q.replace(/“/g, '‘').replace(/”/g, '’')}”`;
 
 function show(k) {
   key = k; const e = data.days[k], [m, d] = k.split('-').map(Number), story = e.k === 'story';
   const n = LEN.slice(0, m - 1).reduce((a, b) => a + b, 0) + d; // counts Feb 29, so every date keeps its number
   const set = (q, v) => $$(`[data-${q}]`).forEach(x => { x.textContent = v; });
-  set('day', d); set('month', MONTHS[m - 1] + '.'); set('n', `${n} / 366`); set('theme', data.themes[m - 1]);
-  set('voice', story ? 'A story' : e.w); set('kind', keyOf(new Date()) === k ? 'Today’s reading' : 'This day’s reading'); set('reflect', e.r); set('quote', quoted(e));
+  set('day', d); set('month', MONTHS[m - 1]); set('n', `${n} / 366`); set('theme', data.themes[m - 1]);
+  set('voice', story ? 'A story' : e.w); set('kind', keyOf(new Date()) === k ? 'Today’s reading' : 'This day’s reading'); set('reflect', e.r); set('quote', quoted(e)); document.querySelector('.hq').className = `hq ${size(e.q.length)}`;
   dial?.set(k); document.title = `${d} ${MONTHS[m - 1]}: ${e.t} | The Inner Citadel`;
   render();
 }
@@ -37,7 +38,7 @@ function render() {
   t1.innerHTML = '';
   lines(`${d} ${MONTHS[m - 1]}`, 'kick', t1);
   if (story) lines(e.t, 'q q2', t1);
-  const L = e.q.length; lines(quoted(e), story ? 'q story' : `q ${L < 75 ? 'q1' : L < 135 ? 'q2' : L < 215 ? 'q3' : 'q4'}`, t1);
+  lines(quoted(e), story ? 'q story' : `q ${size(e.q.length)}`, t1);
   lines(story ? e.s : `${e.w}, ${e.s}`, 'src', t1);
   $$('span', t1).forEach((s, i) => s.style.setProperty('--i', i));
   const h = document.querySelector('#endTitle'); h.innerHTML = ''; const tmp = document.createElement('div'); h.append(tmp); lines(e.t + (/[?.]$/.test(e.t) ? '' : '.'), 'endt', tmp);
