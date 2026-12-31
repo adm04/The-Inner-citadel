@@ -136,6 +136,13 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--amber); outline
 #dial canvas { display: block; width: 100%; height: 100%; font-size: calc(20 * var(--t)); }
 #tlMonths { display: flex; justify-content: space-between; padding: calc(14 * var(--t)) calc(var(--m) - 10 * var(--u)) 0; } #timeline #tlMonths button { padding: calc(12 * var(--u)) calc(10 * var(--u)); opacity: .65; } #timeline #tlMonths .on { opacity: 1; color: var(--amber); }
 .tlHelp { display: flex; justify-content: space-between; padding: calc(12 * var(--t)) var(--m) calc(30 * var(--t)); font-size: calc(17 * var(--u)); opacity: .8; } .tlHelp i { display: inline-block; width: .55em; height: .55em; background: var(--amber); margin-right: .5em; }
+
+/* footer */
+#foot { --t: min(var(--u), calc(100vh / 860)); position: relative; z-index: 4; min-height: 100vh; min-height: 100svh; background: var(--bg); display: grid; grid-template-columns: 1fr auto; grid-template-rows: 1fr auto; gap: calc(30 * var(--t)); padding: calc(150 * var(--t)) var(--m) calc(40 * var(--t)); }
+#foot nav { display: flex; flex-direction: column; align-items: flex-start; font-size: calc(72 * var(--t)); line-height: 1.1; letter-spacing: -.06em; } #foot nav button:hover { color: var(--amber); }
+.crest { justify-self: end; align-self: end; text-align: center; font-size: calc(44 * var(--t)); letter-spacing: -.05em; line-height: 1; } .crest img { display: block; height: calc(480 * var(--t)); margin-bottom: calc(24 * var(--t)); }
+.by { grid-column: 1 / -1; font-size: calc(17 * var(--u)); opacity: .8; }
+
 #shutter { position: fixed; inset: 0; z-index: 9; pointer-events: none; --shut: 0; transition: --shut .42s var(--out); background: repeating-linear-gradient(90deg, #e8dcc8 0 calc(var(--shut) * 100vw / 24 + var(--shut) * 1px), transparent calc(var(--shut) * 100vw / 24 + var(--shut) * 1px) calc(100vw / 24)); visibility: hidden; transition: --shut .42s var(--out), visibility 0s .42s; }
 #shutter.shut { --shut: 1; visibility: visible; transition: --shut .22s ease-in, visibility 0s; }
 
@@ -173,7 +180,7 @@ html.intro { overflow: hidden; }  .intro #hero { pointer-events: none; }
   .ch { padding-bottom: calc(110 * var(--u)); } .ch h3 { font-size: calc(80 * var(--u)); } .ch p:last-child { font-size: calc(36 * var(--u)); }
   #timeline { --t: min(var(--u), calc(100vh / 1500)); min-height: calc(1300 * var(--t)); } #timeline button, .tlKick, #tlSrc, .tlHelp { font-size: calc(26 * var(--u)); } .tlTop { padding-top: calc(50 * var(--u)); } .tlKick { flex-direction: column; gap: calc(8 * var(--u)); }
   #tlFace { max-width: none; } #tlQuote.q1 { font-size: calc(112 * var(--t)); } #tlQuote.q2 { font-size: calc(88 * var(--t)); } #tlQuote.q3 { font-size: calc(72 * var(--t)); } #tlQuote.q4 { font-size: calc(50 * var(--t)); } #dial { height: calc(330 * var(--t)); } #dial canvas { font-size: calc(27 * var(--t)); }
-  .tlHelp { flex-wrap: wrap; row-gap: calc(12 * var(--u)); } .by { order: 1; width: 100%; text-align: center; }
+  #foot { --t: min(var(--u), calc(100vh / 1500)); grid-template-columns: 1fr; padding-top: calc(205 * var(--t)); } #foot nav { font-size: calc(84 * var(--t)); } .crest { font-size: calc(48 * var(--t)); } .crest img { height: calc(420 * var(--t)); } .by { font-size: calc(26 * var(--u)); }
   #timeline #tlMonths button { font-size: calc(23 * var(--u)); padding: calc(22 * var(--u)) calc(8 * var(--u)); } #timeline #tlRead { padding: calc(22 * var(--u)) calc(26 * var(--u)); }
   .year { font-size: calc(84 * var(--u)); } .mouse { width: calc(54 * var(--u)); height: calc(86 * var(--u)); }
   .mouse b { width: calc(12 * var(--u)); height: calc(18 * var(--u)); margin-left: calc(-6 * var(--u)); }
