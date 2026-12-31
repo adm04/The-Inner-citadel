@@ -1,0 +1,15 @@
+Copyright (c) 2026 ADM. All rights reserved.
+
+The code, design, emblem and original writing in this repository, including
+the daily notes, belong to ADM. They may not be copied, changed, published or
+sold without written permission from ADM.
+
+This notice does not cover work by others, which keeps its own terms:
+
+- Quotations: public-domain translations by George Long, Hastings Crossley
+  and Aubrey Stewart.
+- Painting: Joseph-Marie Vien, 1765, public domain.
+- Bust: sculpted over a scan from the Three D Scans project.
+- Fonts: Host Grotesk and Geist Mono, SIL Open Font License.
+- Libraries installed through npm, such as three.js and Lenis: their own
+  open-source licenses.
