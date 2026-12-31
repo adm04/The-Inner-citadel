@@ -364,4 +364,5 @@ async function load() {
 }
 initDay({ onRender: () => measure(), onChange: () => { lenis.scrollTo(0, { immediate: true }); dirty = true; toQuote(); }, onTimeline: () => lenis.scrollTo(yearEl.offsetTop, { immediate: true, force: true }), onLearn: () => lenis.scrollTo(learnAt(.13), { immediate: true, force: true }), onLife: () => lenis.scrollTo(lifeEl.offsetTop, { immediate: true, force: true }), onTop: () => lenis.scrollTo(0, { immediate: true, force: true }), onOpen: o => o ? lenis.stop() : lenis.start() });
 initLife();
+new IntersectionObserver(([e]) => $('.logo').classList.toggle('off', e.isIntersecting), { rootMargin: '0px 0px -40px' }).observe($('#foot')); // the footer has its own logo
 addEventListener('resize', resize); resize(); lenis.stop(); requestAnimationFrame(tick); if (gl) load().catch(() => { finishIntro(); }); else finishIntro();
