@@ -173,6 +173,7 @@ html.intro { overflow: hidden; }  .intro #hero { pointer-events: none; }
   .ch { padding-bottom: calc(110 * var(--u)); } .ch h3 { font-size: calc(80 * var(--u)); } .ch p:last-child { font-size: calc(36 * var(--u)); }
   #timeline { --t: min(var(--u), calc(100vh / 1500)); min-height: calc(1300 * var(--t)); } #timeline button, .tlKick, #tlSrc, .tlHelp { font-size: calc(26 * var(--u)); } .tlTop { padding-top: calc(50 * var(--u)); } .tlKick { flex-direction: column; gap: calc(8 * var(--u)); }
   #tlFace { max-width: none; } #tlQuote.q1 { font-size: calc(112 * var(--t)); } #tlQuote.q2 { font-size: calc(88 * var(--t)); } #tlQuote.q3 { font-size: calc(72 * var(--t)); } #tlQuote.q4 { font-size: calc(50 * var(--t)); } #dial { height: calc(330 * var(--t)); } #dial canvas { font-size: calc(27 * var(--t)); }
+  .tlHelp { flex-wrap: wrap; row-gap: calc(12 * var(--u)); } .by { order: 1; width: 100%; text-align: center; }
   #timeline #tlMonths button { font-size: calc(23 * var(--u)); padding: calc(22 * var(--u)) calc(8 * var(--u)); } #timeline #tlRead { padding: calc(22 * var(--u)) calc(26 * var(--u)); }
   .year { font-size: calc(84 * var(--u)); } .mouse { width: calc(54 * var(--u)); height: calc(86 * var(--u)); }
   .mouse b { width: calc(12 * var(--u)); height: calc(18 * var(--u)); margin-left: calc(-6 * var(--u)); }
